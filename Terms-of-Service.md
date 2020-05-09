@@ -1,1 +1,1 @@
-Our app may sometimes be down but don't worry. We'll be back up in a jiffy.
+By using this app, you grant us all rights to your content and we may sell your data to anyone for profit as you see fit.
